@@ -1,3 +1,5 @@
+The base URL for all API resources is [`https://tabletome.com/api`](https://tabletome.com/api)
+
 # Index
 
 ### [Spells](api.spells)
