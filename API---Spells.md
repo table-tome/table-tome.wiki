@@ -5,6 +5,6 @@
 | GET /spells         | Get all spells                       |
 | POST /spells/create | Create a spell (requires a password) |
 
-## GET /spells
+## GET `/spells`
 
-## Post /spells/create
+## POST `/spells/create`
