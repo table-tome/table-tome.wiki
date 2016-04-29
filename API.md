@@ -4,5 +4,5 @@
 
 | Endpoint            | Description                          |
 |---------------------|--------------------------------------|
-| GET /spells         | Get all spells                       |
-| POST /spells/create | Create a spell (requires a password) |
+| [GET /spells](api.spells#get-spells)         | Get all spells                       |
+| [POST /spells/create](api.spells#get-spellscreate) | Create a spell (requires a password) |
