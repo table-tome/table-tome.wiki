@@ -1,0 +1,3 @@
+# API
+
+- [Spells](api.spells)
