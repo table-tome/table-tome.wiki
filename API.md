@@ -1,6 +1,6 @@
 # Index
 
-### Spells
+### [Spells](api.spells)
 
 | Endpoint            | Description                          |
 |---------------------|--------------------------------------|
