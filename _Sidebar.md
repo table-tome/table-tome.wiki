@@ -1,7 +1,7 @@
 # Contributing
 
 - [Coding Standards](coding-standards)
-- [Branching Guidelines](branching-guidelines)
+- [Git Branching Guidelines](git-branching-guidelines)
 
 - - -
 
