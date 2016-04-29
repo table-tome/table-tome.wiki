@@ -1,6 +1,4 @@
-### [Home](home)
-
-- - -
+[Home](home)
 
 # Contributing
 
