@@ -1,1 +1,1 @@
-Welcome to the table-tome wiki!
+Welcome to the Table Tome wiki!
