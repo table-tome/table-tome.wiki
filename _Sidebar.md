@@ -5,6 +5,6 @@
 
 - - -
 
-# API
+# [API](api)
 
 - [Spells](api.spells)
