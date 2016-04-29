@@ -1,1 +1,8 @@
-Yes, the API will go here when there's an API.
+# Index
+
+### Spells
+
+| Endpoint            | Description                          |
+|---------------------|--------------------------------------|
+| GET /spells         | Get all spells                       |
+| POST /spells/create | Create a spell (requires a password) |
