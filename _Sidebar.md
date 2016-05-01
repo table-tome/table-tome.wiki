@@ -10,3 +10,4 @@
 # [API](api)
 
 - [Spells](api.spells)
+- [Spell Lists](api.spell-lists)
