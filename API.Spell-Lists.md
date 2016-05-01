@@ -1,4 +1,4 @@
-# Spells
+# Spell Lists
 
 | Endpoint | Description |
 | --- | --- |
